@@ -1,2 +1,3 @@
-# nmemdb-cli
+# inMemDB CLI
+
 CLI to serve inMemDB server
